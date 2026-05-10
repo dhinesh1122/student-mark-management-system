@@ -24,7 +24,7 @@
   }
           class Studentmarktotal
           {
-              public void marktotal()
+               void marktotal()
               {
                   int total = Student.tamil + Student.english + Student.maths + Student.science + Student.social;
                   System.out.println("the total mark is=" + total);
@@ -92,13 +92,13 @@
                           System.out.println("Not eligible for grade");
                       }
               }
-              public void markavg()
+               void markavg()
               {
                   double avg = Student.tamil + Student.english + Student.maths + Student.science + Student.social;
                   avg = avg / 5 ;
                   System.out.println("the avg is =" + avg);
               }
-              public void getMarklist()
+              void getMarklist()
               {
                   marktotal();
                   markavg();
